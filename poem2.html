@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>माझं प्रेम... ❤️</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #fff0f3 0%, #ffc8dd 100%);
+            font-family: 'Mukta', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            color: #4a4a4a;
+            overflow: hidden; 
+        }
+
+        .floating-hearts {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .f-heart {
+            position: absolute;
+            color: #ff99ac;
+            font-size: 24px;
+            opacity: 0;
+            animation: floatUp 6s ease-in-out infinite;
+        }
+
+        .h1 { left: 15%; animation-delay: 0s; font-size: 30px; }
+        .h2 { left: 85%; animation-delay: 1.5s; font-size: 20px; }
+        .h3 { left: 25%; animation-delay: 3s; font-size: 28px; }
+        .h4 { left: 75%; animation-delay: 4.5s; font-size: 35px; }
+        .h5 { left: 50%; animation-delay: 2s; font-size: 22px; }
+
+        @keyframes floatUp {
+            0% { transform: translateY(100vh) scale(0.5); opacity: 0; }
+            20% { opacity: 0.7; }
+            80% { opacity: 0.7; }
+            100% { transform: translateY(-10vh) scale(1.2); opacity: 0; }
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(255, 153, 172, 0.2);
+            text-align: center;
+            max-width: 500px;
+            border: 2px solid #ffe5ec;
+            z-index: 2; 
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .poem {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            margin-bottom: 25px;
+            color: #5c3a21;
+            font-weight: 500;
+        }
+
+        .footer-text {
+            margin-top: 15px;
+            margin-bottom: 25px;
+            font-style: italic;
+            color: #d16d86;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .btn-back {
+            display: inline-block;
+            background-color: #ffffff;
+            color: #ff8fab;
+            padding: 10px 25px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-size: 1rem;
+            font-weight: bold;
+            border: 2px solid #ff8fab;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(255, 143, 171, 0.2);
+        }
+        
+        .btn-back:hover {
+            background-color: #ff8fab;
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="floating-hearts">
+        <div class="f-heart h1">💖</div>
+        <div class="f-heart h2">💕</div>
+        <div class="f-heart h3">💗</div>
+        <div class="f-heart h4">💓</div>
+        <div class="f-heart h5">💖</div>
+    </div>
+
+    <div class="card">
+        <div class="poem">
+            कधी चांदण्यांसारखी हसतेस तू,<br>
+            कधी पावसात भिजलेली माती वाटतेस.<br>
+            माझ्या प्रत्येक श्वासात आता,<br>
+            फक्त तू आणि तूच भासतेस.<br><br>
+
+            शब्दांत कसं सांगू तुला,<br>
+            माझ्यासाठी तू नक्की काय आहेस.<br>
+            माझ्या हरवलेल्या या होडीची,<br>
+            तूच एक सुंदर दिशा आहेस.<br><br>
+
+            हातांत हात तुझा असावा,<br>
+            आणि आयुष्याचा प्रवास असाच चालत राहो.<br>
+            तुझ्यावरचं माझं हे निर्मळ प्रेम,<br>
+            काळाच्याही पलीकडे जावो.
+        </div>
+        
+        <div class="footer-text">
+            कायम तुझाच... ❤️
+        </div>
+
+        <!-- Button to go back to the first poem -->
+        <a href="puzzle.html" class="btn-back">पुढचं सरप्राईज ➔</a>
+    </div>
+
+</body>
+</html>
